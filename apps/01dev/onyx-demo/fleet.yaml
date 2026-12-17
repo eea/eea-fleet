@@ -10,5 +10,5 @@ helm:
   values:
     global:
       pullPolicy: IfNotPresent
-      version: v5.2.8
+      version: v5.2.9
   version: 0.4.4
